@@ -222,11 +222,6 @@ window.portfolioData = [
         "type": "image"
       },
       {
-        "src": "assets/work-9.webp",
-        "alt": "Aarambh project image 2",
-        "type": "image"
-      },
-      {
         "src": "assets/work-11.webp",
         "alt": "Aarambh project image 3",
         "type": "image"
@@ -292,11 +287,6 @@ window.portfolioData = [
       {
         "src": "assets/work-41.webp",
         "alt": "Office with kingfisher wall mural 202606111046",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-42.webp",
-        "alt": "Reindeer illustration magazine c… 202606111046",
         "type": "image"
       }
     ],
