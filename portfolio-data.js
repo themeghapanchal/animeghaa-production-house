@@ -13,19 +13,6 @@ window.portfolioData = [
     "subtitle": "Australia / Commercial"
   },
   {
-    "id": "body-mechanics",
-    "title": "Body Mechanics",
-    "tag": "Character",
-    "desc": "3D Animation Study",
-    "media": [
-      {
-        "src": "assets/body-mechanics.mp4",
-        "type": "video"
-      }
-    ],
-    "subtitle": "3D Animation Study"
-  },
-  {
     "id": "attitude-problem",
     "title": "Attitude Problem",
     "tag": "Character",
@@ -211,88 +198,6 @@ window.portfolioData = [
     "subtitle": ""
   },
   {
-    "id": "aarambh",
-    "title": "Aarambh",
-    "tag": "Brand Identity",
-    "desc": "Brand identity built around Devanagari script and handcrafted texture for a cultural performance collective.",
-    "media": [
-      {
-        "src": "assets/work-10.webp",
-        "alt": "Aarambh project image 1",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-11.webp",
-        "alt": "Aarambh project image 3",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-12.webp",
-        "alt": "Aarambh project image 4",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-13.webp",
-        "alt": "Aarambh project image 5",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-14.webp",
-        "alt": "Aarambh project image 6",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-15.webp",
-        "alt": "Aarambh project image 7",
-        "type": "image"
-      }
-    ],
-    "subtitle": ""
-  },
-  {
-    "id": "calii-love",
-    "title": "Calii Love",
-    "tag": "Packaging",
-    "desc": "Takeaway bag system for a tropical restaurant brand. Minimal structure, bold type, and botanical pattern detail.",
-    "media": [
-      {
-        "src": "assets/work-33.webp",
-        "alt": "Calii Love project image 1",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-32.webp",
-        "alt": "Calii Love project image 2",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-34.webp",
-        "alt": "Calii Love project image 3",
-        "type": "image"
-      }
-    ],
-    "subtitle": ""
-  },
-  {
-    "id": "geometric-illustration",
-    "title": "Geometric illustration",
-    "tag": "Illustration",
-    "desc": "Geometric character and bird illustrations across editorial, apparel and mural applications.",
-    "media": [
-      {
-        "src": "assets/work-40.webp",
-        "alt": "Grey hoodie with reindeer graphic 202606111046",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-41.webp",
-        "alt": "Office with kingfisher wall mural 202606111046",
-        "type": "image"
-      }
-    ],
-    "subtitle": ""
-  },
-  {
     "id": "ekho-surf",
     "title": "Ekho Surf",
     "tag": "Packaging",
@@ -301,35 +206,6 @@ window.portfolioData = [
       {
         "src": "assets/work-46.webp",
         "alt": "Ekho Surf project image 1",
-        "type": "image"
-      }
-    ],
-    "subtitle": ""
-  },
-  {
-    "id": "editorial-illustration",
-    "title": "Editorial & storybook work",
-    "tag": "Illustration",
-    "desc": "Illustration presented in magazines, picture books and comic layouts.",
-    "media": [
-      {
-        "src": "assets/work-52.webp",
-        "alt": "Editorial illustration magazine … 202606111047",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-56.webp",
-        "alt": "Newspaper open to comic section 202606111047",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-57.webp",
-        "alt": "Open children's picture book ill… 202606111047 (1)",
-        "type": "image"
-      },
-      {
-        "src": "assets/work-58.webp",
-        "alt": "Open children's picture book ill… 202606111047",
         "type": "image"
       }
     ],
@@ -382,7 +258,7 @@ window.portfolioData = [
     "desc": "children’s story",
     "media": [
       {
-        "src": "assets/bal-hanuman-story-01.mp4",
+        "src": "assets/bal-hanuman-story-01-final.mp4",
         "type": "video"
       }
     ]
@@ -395,7 +271,110 @@ window.portfolioData = [
     "desc": "Hindi UGC Product Ad",
     "media": [
       {
-        "src": "assets/nveda-06.mp4",
+        "src": "assets/nveda-06-updated.mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "id": "iga-point-cook",
+    "title": "IGA Point Cook",
+    "tag": "Graphic Design",
+    "subtitle": "Fold-out promotional flyer",
+    "desc": "Fold-out promotional flyer",
+    "media": [
+      {
+        "src": "assets/iga-point-cook-closed.jpg",
+        "type": "image"
+      },
+      {
+        "src": "assets/iga-point-cook-open.jpg",
+        "type": "image"
+      }
+    ]
+  },
+  {
+    "id": "serene",
+    "title": "Serene",
+    "tag": "Illustrations",
+    "subtitle": "",
+    "desc": "",
+    "media": [
+      {
+        "src": "assets/serene.jpg",
+        "type": "image"
+      },
+      {
+        "src": "assets/serene-timelapse.mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "id": "demo-ugc-content",
+    "title": "Demo UGC Content",
+    "tag": "AI Generations",
+    "subtitle": "",
+    "desc": "",
+    "media": [
+      {
+        "src": "assets/demo-ugc-content.mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "id": "ugc-of-bistro",
+    "title": "UGC of Bistro",
+    "tag": "AI Generations",
+    "subtitle": "",
+    "desc": "",
+    "media": [
+      {
+        "src": "assets/ugc-of-bistro.mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "id": "football-broadcast",
+    "title": "Football Broadcast",
+    "tag": "AI Generations",
+    "subtitle": "",
+    "desc": "",
+    "media": [
+      {
+        "src": "assets/football-broadcast-01.mp4",
+        "type": "video"
+      },
+      {
+        "src": "assets/football-broadcast-02.mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "id": "utopia-avadh-vapi",
+    "title": "Utopia Avadh Vapi",
+    "tag": "AI Generations",
+    "subtitle": "",
+    "desc": "",
+    "media": [
+      {
+        "src": "assets/utopia-avadh-vapi.mp4",
+        "type": "video"
+      }
+    ]
+  },
+  {
+    "id": "aqredited",
+    "title": "Aqredited",
+    "tag": "Animation",
+    "subtitle": "Motion Graphics",
+    "desc": "Motion Graphics",
+    "media": [
+      {
+        "src": "assets/aqredited.mp4",
         "type": "video"
       }
     ]
