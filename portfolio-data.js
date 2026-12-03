@@ -7,7 +7,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/vic-beach.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "Australia / Commercial"
@@ -20,7 +22,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/attitude-problem.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "2026"
@@ -33,7 +37,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/barbie-vlogs.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "Mainframe Studios"
@@ -46,7 +52,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/dragon.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "Creature Animation"
@@ -59,7 +67,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/dino.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "Dino Walk Cycle"
@@ -72,7 +82,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/bheem.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 720,
+        "height": 1280
       }
     ],
     "subtitle": "Landing Animation"
@@ -85,7 +97,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/gameplay.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "In-engine Animation"
@@ -98,7 +112,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/oralb.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "Product Reveal"
@@ -111,7 +127,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/trippy-mandala.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1280,
+        "height": 720
       }
     ],
     "subtitle": "Commercial"
@@ -125,32 +143,44 @@ window.portfolioData = [
       {
         "src": "assets/model-1.webp",
         "alt": "Medical device model, view 1",
-        "type": "image"
+        "type": "image",
+        "width": 1800,
+        "height": 949
       },
       {
         "src": "assets/model-12.webp",
         "alt": "Medical device model, view 2",
-        "type": "image"
+        "type": "image",
+        "width": 1800,
+        "height": 949
       },
       {
         "src": "assets/model-10.webp",
         "alt": "Medical device model, view 3",
-        "type": "image"
+        "type": "image",
+        "width": 1800,
+        "height": 949
       },
       {
         "src": "assets/model-8.webp",
         "alt": "Medical device model, view 4",
-        "type": "image"
+        "type": "image",
+        "width": 1800,
+        "height": 949
       },
       {
         "src": "assets/model-6.webp",
         "alt": "Medical device model, view 5",
-        "type": "image"
+        "type": "image",
+        "width": 1800,
+        "height": 949
       },
       {
         "src": "assets/model-5.webp",
         "alt": "Medical device model, view 6",
-        "type": "image"
+        "type": "image",
+        "width": 1800,
+        "height": 949
       }
     ],
     "subtitle": ""
@@ -164,7 +194,9 @@ window.portfolioData = [
       {
         "src": "assets/illustration-0.webp",
         "alt": "Dragon illustration",
-        "type": "image"
+        "type": "image",
+        "width": 1456,
+        "height": 816
       }
     ],
     "subtitle": ""
@@ -178,7 +210,9 @@ window.portfolioData = [
       {
         "src": "assets/illustration-1.webp",
         "alt": "Fantasy game asset",
-        "type": "image"
+        "type": "image",
+        "width": 1456,
+        "height": 816
       }
     ],
     "subtitle": ""
@@ -192,7 +226,9 @@ window.portfolioData = [
       {
         "src": "assets/illustration-2.webp",
         "alt": "Sword illustration",
-        "type": "image"
+        "type": "image",
+        "width": 1456,
+        "height": 816
       }
     ],
     "subtitle": ""
@@ -206,7 +242,9 @@ window.portfolioData = [
       {
         "src": "assets/work-46.webp",
         "alt": "Ekho Surf project image 1",
-        "type": "image"
+        "type": "image",
+        "width": 1376,
+        "height": 768
       }
     ],
     "subtitle": ""
@@ -219,7 +257,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/ai-vicbeach.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1920,
+        "height": 1080
       }
     ],
     "subtitle": "AI-generated sports film"
@@ -232,7 +272,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/ai-cartier.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1920,
+        "height": 1080
       }
     ],
     "subtitle": "AI-generated jewellery concept"
@@ -245,7 +287,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/meriflex.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 832,
+        "height": 464
       }
     ],
     "subtitle": "Medical device animation"
@@ -259,7 +303,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/bal-hanuman-story-01-final.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1080,
+        "height": 1920
       }
     ]
   },
@@ -272,7 +318,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/nveda-06-updated.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1080,
+        "height": 1920
       }
     ]
   },
@@ -285,11 +333,15 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/iga-point-cook-closed.jpg",
-        "type": "image"
+        "type": "image",
+        "width": 1670,
+        "height": 941
       },
       {
         "src": "assets/iga-point-cook-open.jpg",
-        "type": "image"
+        "type": "image",
+        "width": 1448,
+        "height": 1086
       }
     ]
   },
@@ -302,11 +354,15 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/serene.jpg",
-        "type": "image"
+        "type": "image",
+        "width": 1456,
+        "height": 816
       },
       {
         "src": "assets/serene-timelapse.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1920,
+        "height": 1080
       }
     ]
   },
@@ -319,7 +375,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/demo-ugc-content.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1080,
+        "height": 1920
       }
     ]
   },
@@ -332,7 +390,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/ugc-of-bistro.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1080,
+        "height": 1920
       }
     ]
   },
@@ -345,11 +405,15 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/football-broadcast-01.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1920,
+        "height": 1080
       },
       {
         "src": "assets/football-broadcast-02.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1920,
+        "height": 1080
       }
     ]
   },
@@ -362,7 +426,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/utopia-avadh-vapi.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1920,
+        "height": 1080
       }
     ]
   },
@@ -375,7 +441,9 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/aqredited.mp4",
-        "type": "video"
+        "type": "video",
+        "width": 1920,
+        "height": 1080
       }
     ]
   }
