@@ -357,12 +357,6 @@ window.portfolioData = [
         "type": "image",
         "width": 1456,
         "height": 816
-      },
-      {
-        "src": "assets/serene-timelapse.mp4",
-        "type": "video",
-        "width": 1920,
-        "height": 1080
       }
     ]
   },
@@ -441,6 +435,21 @@ window.portfolioData = [
     "media": [
       {
         "src": "assets/aqredited.mp4",
+        "type": "video",
+        "width": 1920,
+        "height": 1080
+      }
+    ]
+  },
+  {
+    "id": "serene-timelapse",
+    "title": "Serene",
+    "tag": "AI Generations",
+    "subtitle": "",
+    "desc": "",
+    "media": [
+      {
+        "src": "assets/serene-timelapse.mp4",
         "type": "video",
         "width": 1920,
         "height": 1080
