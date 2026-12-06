@@ -39,7 +39,7 @@ function showItem(){
  const item=current[index],content=dialog.querySelector('.dialog-content');
  content.querySelector('video')?.pause();content.replaceChildren();
  const media=document.createElement(item.type==='video'?'video':'img');
- if(item.type==='video'){media.controls=true;media.playsInline=true;media.preload='metadata';media.addEventListener('loadedmetadata',fitViewer,{once:true});}
+ if(item.type==='video'){if(item.poster)media.poster=item.poster;media.controls=true;media.playsInline=true;media.preload='metadata';media.addEventListener('loadedmetadata',fitViewer,{once:true});}
  else{media.alt=item.alt||project.title;media.addEventListener('load',fitViewer,{once:true});}
  media.src=item.src;content.append(media);
  dialog.querySelector('.dialog-title').textContent=project.title;
@@ -58,3 +58,10 @@ dialog?.addEventListener('click',event=>{if(event.target===dialog){const r=dialo
 function step(d){index=(index+d+current.length)%current.length;dialog.querySelector('video')?.pause();showItem()}
 dialog?.querySelectorAll('[data-nav]').forEach(btn=>btn.addEventListener('click',()=>step(Number(btn.dataset.nav))));dialog?.addEventListener('keydown',event=>{if(event.target.tagName==='VIDEO')return;if(event.key==='ArrowRight'){event.preventDefault();step(1)}if(event.key==='ArrowLeft'){event.preventDefault();step(-1)}});
 document.querySelectorAll('[data-filter]').forEach(btn=>btn.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.setAttribute('aria-pressed',String(x===btn)));document.querySelectorAll('[data-category]').forEach(card=>card.hidden=btn.dataset.filter!=='all'&&card.dataset.category!==btn.dataset.filter)}));
+
+// Open the specific gallery project linked from the homepage, without autoplaying audio.
+const linkedProject=new URLSearchParams(location.search).get('project');
+if(dialog&&linkedProject&&window.portfolioData?.some(item=>item.id===linkedProject)){
+ const trigger=[...document.querySelectorAll('[data-project]')].find(item=>item.dataset.project===linkedProject);
+ if(trigger){trigger.focus({preventScroll:true});openGallery(linkedProject);}
+}

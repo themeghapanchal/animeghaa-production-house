@@ -1,5 +1,21 @@
 window.portfolioData = [
   {
+    "id": "mahabharat",
+    "title": "Mahabharat",
+    "tag": "AI Generations",
+    "desc": "The Weight of Destiny",
+    "subtitle": "The Weight of Destiny",
+    "media": [
+      {
+        "src": "assets/mahabharat.mp4",
+        "type": "video",
+        "width": 1920,
+        "height": 1080,
+        "poster": "assets/mahabharat-poster.jpg"
+      }
+    ]
+  },
+  {
     "id": "vic-beach",
     "title": "Vic Beach Volleyball",
     "tag": "Commercial",
