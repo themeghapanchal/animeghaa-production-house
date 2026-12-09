@@ -16,6 +16,22 @@ window.portfolioData = [
     ]
   },
   {
+    "id": "lion-vfx",
+    "title": "Lion VFX",
+    "tag": "AI Generations",
+    "desc": "",
+    "subtitle": "",
+    "media": [
+      {
+        "src": "assets/lion-vfx.mp4",
+        "type": "video",
+        "width": 1920,
+        "height": 1080,
+        "poster": "assets/lion-vfx.jpg"
+      }
+    ]
+  },
+  {
     "id": "vic-beach",
     "title": "Vic Beach Volleyball",
     "tag": "Commercial",
