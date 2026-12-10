@@ -32,6 +32,22 @@ window.portfolioData = [
     ]
   },
   {
+    "id": "hermes-ad",
+    "title": "Hermès Ad",
+    "tag": "AI Generations",
+    "desc": "",
+    "subtitle": "",
+    "media": [
+      {
+        "src": "assets/hermes-ad.mp4",
+        "type": "video",
+        "width": 1080,
+        "height": 1920,
+        "poster": "assets/hermes-ad.jpg"
+      }
+    ]
+  },
+  {
     "id": "vic-beach",
     "title": "Vic Beach Volleyball",
     "tag": "Commercial",
