@@ -1,0 +1,84 @@
+/* Internal-page theme only. The homepage never loads this stylesheet. */
+:root{--orange:#ff930a;--bg:#090610;--text:#f6f3f8;--muted:#c0b8cc;--line:#a992c84f}
+body,body.portfolio-page{margin:0;background:#090610;background-image:none;color:var(--text);font-family:'Trebuchet MS',Arial,sans-serif;font-size:16px;line-height:1.55;isolation:isolate}
+body::before{content:'';position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 90% 15%,#ff930a0c,transparent 48%),radial-gradient(ellipse at 0% 75%,#24004666,transparent 60%)}
+.wrap{width:min(1440px,calc(100% - 80px));max-width:none;margin-inline:auto}
+h1{font-family:Arial,Helvetica,sans-serif;font-weight:650;letter-spacing:-.045em;line-height:1.04;text-wrap:balance}
+h2,h3,h4,h5,h6,button,.nav{font-family:'Trebuchet MS',Arial,sans-serif}
+h1,h2,h3,p,dd,dt,figcaption,a,li{overflow-wrap:anywhere}
+.portfolio-page .page-intro{padding:74px 0 54px}
+.page-intro h1{font-family:Arial,Helvetica,sans-serif;font-size:clamp(3rem,6.3vw,6.8rem);font-weight:650;line-height:1.04;letter-spacing:-.045em;max-width:1120px;margin:20px 0 28px}
+.portfolio-page .eyebrow,.eyebrow{color:#ff930a;text-transform:uppercase;font-weight:bold;font-size:.83rem;line-height:1.5;letter-spacing:.055em}
+.page-intro>p:not(.eyebrow){color:#c0b8cc;font-size:1.12rem;line-height:1.55;max-width:750px}
+.portfolio-page .section-head h2,.gallery-section>h2,.model-details h2,.portfolio-page .contact-inner h2{font-size:clamp(1.65rem,2.9vw,2.7rem);line-height:1.15;letter-spacing:-.025em;font-weight:bold;max-width:900px}
+.gallery-section>p,.card p,.contact-inner p,.model-details>p{color:#c0b8cc;font-size:1rem;line-height:1.55}
+.gallery-section{padding-bottom:64px}.section-head{margin-bottom:28px}
+.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:38px 26px}
+.card{border:0;border-radius:0;background:transparent;overflow:visible;box-shadow:none;backdrop-filter:none;transition:none}
+.card::before,.card::after{display:none}.card:hover{transform:none;border:0;box-shadow:none}
+.card-open{padding:0;text-align:left;min-width:0}
+.card-media{height:clamp(240px,30vw,430px);width:100%;margin:0 0 20px;aspect-ratio:auto;display:block;border-radius:22px;overflow:hidden;background:#130c20;border:1px solid #a992c824}
+.card-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:1;min-height:0}
+.card .tag{color:#ff930a;font-size:.76rem;font-weight:bold;letter-spacing:.055em;line-height:1.5}
+.card h3{font-size:1.55rem;font-weight:bold;line-height:1.25;letter-spacing:-.025em;margin:8px 0}
+.card p{font-size:.96rem}.card-open:hover .card-media img{transform:scale(1.015)}
+.filters button{font-size:.94rem;min-height:44px;padding:9px 18px;border:1px solid #a992c84f;border-radius:999px;background:transparent;background-image:none;color:#f6f3f8}
+.filters button[aria-pressed=true]{background:#ff930a;border-color:#ff930a;color:#11071a}
+.model-cover,.model-thumbs button,.gallery-section figure{background:#130c20;border:1px solid #a992c84f;border-top-color:#d4baf367;box-shadow:none;backdrop-filter:none}
+.model-cover::after,.model-thumbs button::after{display:none}
+.model-thumbs img{object-fit:contain}
+.contact-section{background:transparent!important;padding:64px 0}
+.contact-inner{padding:44px;border-radius:24px;background:linear-gradient(135deg,#ffffff05,transparent 60%),#1a122aeb;border:1px solid #a992c84f;border-top-color:#d4baf367;gap:40px}
+.contact-inner h2{font-weight:bold}.contact-links span{font-size:.78rem;color:#ff930a}.contact-links a{font-size:clamp(1rem,1.6vw,1.35rem)}.contact-links small{font-size:.85rem;line-height:1.5}
+footer{background:transparent!important;border-top:1px solid #a992c829;color:#c0b8cc}.footer-inner{font-size:.9rem;gap:22px}.footer-inner>span{white-space:normal!important}
+.policy-content{color:#c0b8cc}.policy-content h2{font-weight:bold;margin-top:32px;font-size:1.65rem}.policy-content p{font-size:1rem}
+#gallery-dialog{background:linear-gradient(135deg,#20182bfa,#120a1efa 55%,#1b0f2afa);border-color:#a992c87a}#gallery-dialog::backdrop{background:#06030bcc}
+/* Identical logo assets, menu order and full-width header arrangement to Home. */
+.site-header,.portfolio-page .site-header{position:relative;inset:auto;z-index:50;background:transparent;border:0;box-shadow:none;backdrop-filter:none;margin:0;padding:0}
+.site-header .header-inner{position:relative;display:flex;align-items:center;flex-wrap:nowrap;gap:18px;min-height:104px;padding:0;width:calc(100% - clamp(40px,6vw,112px));max-width:none;margin-inline:auto}
+.site-header .mark-link,.site-header .wordmark-link{display:block;flex-shrink:0;line-height:0}
+.site-header .circular-mark{display:block;width:48px;height:48px;object-fit:contain;max-width:none}
+.site-header .wordmark{display:block;width:168px;height:auto;max-width:none;filter:grayscale(1) brightness(0) invert(1)}
+.site-header .nav{display:flex;flex-direction:row;flex-basis:auto;align-items:center;gap:22px;margin-left:auto;font-size:12px;line-height:1.5;padding:0;background:transparent;border:0;border-radius:0}
+.site-header .nav a{display:block;color:#f6f3f8;font-weight:normal;text-shadow:none;white-space:nowrap;padding:0}
+.site-header .nav a:hover,.site-header .nav a[aria-current=page]{color:#ff930a}
+.site-header .nav .contact-nav{padding:13px 18px;border-radius:40px;border:1px solid #ffffff45;background:linear-gradient(135deg,#24004670,#ffffff08);color:#fff;min-height:46px}
+.site-header .nav .contact-nav:hover{background:#ff930a;color:#10002b}
+.site-header .menu-button{display:none;margin-left:auto;border:1px solid #ffffff50;background:transparent;color:white;padding:10px 16px;border-radius:25px;min-height:44px;font-size:14px;font-family:'Trebuchet MS',Arial,sans-serif}
+/* A warm, directional panel distinctly separates project navigation from case content. */
+.next-case.glass{background:linear-gradient(115deg,#ff930a,#ffc36b);border:1px solid #ffc87d;border-radius:24px;color:#180d23;padding:40px;position:relative;margin-top:70px}
+.next-case .eyebrow{color:#3b2044;font-size:.85rem;letter-spacing:.1em;font-weight:bold}
+.next-case h2{color:#180d23;font-size:clamp(1.4rem,2.2vw,2rem);line-height:1.2;max-width:900px;margin-top:12px}
+.next-case .button{background:#180d23;color:#fff;border:1px solid #180d23;min-width:170px}
+.next-case .button:hover{background:#352040;border-color:#352040}
+@media(min-width:1600px){.wrap{width:min(1550px,calc(100% - 112px))}}
+@media(min-width:1800px){.site-header .nav{font-size:14px;gap:30px}}
+@media(max-width:1100px){.site-header .nav{gap:12px;font-size:10px}.site-header .wordmark{width:125px}.site-header .header-inner{gap:12px}}
+@media(max-width:900px){.wrap{width:calc(100% - 48px)}}
+@media(max-width:800px){
+ .site-header .header-inner{flex-wrap:wrap;min-height:76px;padding:14px 0;gap:10px;width:calc(100% - 40px)}
+ .site-header .circular-mark{width:38px;height:38px}.site-header .wordmark{width:130px}
+ .site-header .menu-button{display:block}
+ .site-header .nav{display:none;flex-basis:100%;flex-direction:column;align-items:stretch;font-size:14px;gap:0;margin:0}
+ .site-header .nav.open{display:flex;padding:8px 18px;background:#191124f5;border:1px solid #a992c84f;border-radius:20px}
+ .site-header .nav a{padding:14px 0;white-space:normal}.site-header .nav .contact-nav{padding:12px 18px;margin:6px 0}
+ .portfolio-page .page-intro{padding:46px 0 38px}
+ .page-intro h1{font-size:clamp(2.65rem,11.8vw,4.5rem);line-height:1.04;letter-spacing:-.04em;margin:16px 0 22px}
+ .portfolio-page .page-intro .eyebrow{font-size:.76rem;letter-spacing:.035em}
+ .page-intro>p:not(.eyebrow){font-size:1rem}
+ .contact-inner{padding:26px;grid-template-columns:1fr;gap:26px}.contact-section{padding:48px 0}
+ .contact-inner h2{font-size:2rem}.contact-links a{font-size:1rem}.contact-links span{font-size:.76rem}
+ .footer-inner{font-size:.85rem;flex-direction:column;gap:20px}
+ .hero{padding-top:46px}.case-back{margin-top:28px}
+}
+@media(max-width:640px){
+ .wrap{width:calc(100% - 36px)}.hero{padding-top:46px}
+ .grid,.grid.two{grid-template-columns:1fr;gap:34px}
+ .card-media{height:300px;margin-bottom:16px;border-radius:18px}
+ .card h3{font-size:1.4rem}.card p{font-size:.94rem}.card .tag{font-size:.75rem}
+ .filters button{font-size:.86rem;padding:8px 14px}.gallery-section>p{font-size:1rem}
+ .gallery-section{padding-bottom:48px}.portfolio-page .contact-inner h2{font-size:2rem}
+ .next-case.glass{padding:26px;margin-top:40px;display:block}.next-case .button{margin-top:24px;min-width:0;max-width:100%}
+ .policy-content{font-size:1rem}.policy-content h2{font-size:1.5rem}
+}
+@media(max-width:370px){.site-header .wordmark{width:110px}.site-header .header-inner{gap:8px}.site-header .menu-button{padding:9px 12px}}
