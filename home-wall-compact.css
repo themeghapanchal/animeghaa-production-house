@@ -1,9 +1,6 @@
-/* Home only: compact, original-proportion stills, animated as whole lanes. */
-.home-page .media-wall .diagonal-grid{inset:-160px;min-width:0;--tile-gap:12px;gap:var(--tile-gap);align-items:start;}
-.home-page .media-wall .media-column:nth-child(n){height:auto;will-change:transform;}
-/* Override the previous important transform reset without changing the animation. */
-.home-page .media-wall .media-column:nth-child(n){transform:var(--lane-position,none)!important;}
-.home-page .media-wall .media-group{position:relative;inset:auto;display:grid;grid-auto-rows:auto;gap:var(--tile-gap);padding:0 0 var(--tile-gap);}
-.home-page .media-wall .media-card{position:relative;inset:auto;width:100%;height:auto;aspect-ratio:var(--media-ratio);border-radius:10px;will-change:auto;transform:none;}
+.home-page .media-wall .diagonal-grid{inset:-160px;min-width:0;--tile-gap:12px;gap:var(--tile-gap);align-items:stretch;}
+.home-page .media-wall .media-column:nth-child(n){position:relative;height:100%;animation:none!important;transform:none!important;will-change:auto;}
+.home-page .media-wall .media-group{position:absolute;inset:0;display:block;padding:0;}
+.home-page .media-wall .media-card{position:absolute;top:0;left:0;width:100%;height:auto;aspect-ratio:var(--media-ratio);border-radius:10px;will-change:transform;}
 .home-page .media-wall .media-card img{object-fit:contain;}
 @media(max-width:800px){.home-page .media-wall .diagonal-grid{--tile-gap:9px;}.home-page .media-wall .media-card{border-radius:8px;}}
